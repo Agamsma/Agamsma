@@ -1,0 +1,59 @@
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: "30 18 * * *" # 00:00 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data/**", "scripts/**", ".github/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+
+      - name: Project cards, header, skills
+        run: node scripts/build.mjs
+
+      - name: 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/3d-contrib.json
+
+      - name: Contribution snake
+        uses: Platane/snk/svg-only@v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile-snake/snake-dark.svg?color_snake=#22D3EE&color_dots=#18203D,#1E4F6B,#1A8AA8,#22D3EE,#A78BFA
+            profile-snake/snake-light.svg?color_snake=#7C3AED&color_dots=#E3E9F4,#A5E3F0,#4FC3DC,#0891B2,#7C3AED
+
+      - name: Latest repos, activity, stats
+        run: node scripts/update-readme.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A assets profile-3d-contrib profile-snake README.md
+          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+          git commit -m "chore: refresh profile"
+          git push

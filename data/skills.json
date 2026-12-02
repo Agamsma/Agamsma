@@ -1,0 +1,6 @@
+{
+  "AI / ML": ["Python", "PyTorch", "NumPy", "FastAPI", "Ollama", "faster-whisper", "openWakeWord", "Claude API", "MCP"],
+  "Web": ["TypeScript", "React", "Next.js", "Node.js", "Tailwind CSS", "Firebase", "MapLibre", "Framer Motion", "React Native"],
+  "3D / Game": ["Three.js", "React Three Fiber", "Drei", "Blender", "Unreal Engine", "Lenis"],
+  "Tools": ["Git", "GitHub Actions", "Docker", "Playwright", "Vite", "Vercel"]
+}

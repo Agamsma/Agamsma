@@ -1,0 +1,73 @@
+[
+  {
+    "slug": "imperial-x",
+    "title": "Imperial-X",
+    "pitch": "Storm nowcasting dashboard for SIH 2026: which hazard, where, how sure, and how many minutes officials have.",
+    "stack": ["Next.js", "MapLibre", "FastAPI", "Python"],
+    "tag": "SIH 2026",
+    "url": "https://imperial-x-six.vercel.app",
+    "repo": "https://github.com/Agamsma/imperial-x"
+  },
+  {
+    "slug": "kuevents",
+    "title": "KU Events",
+    "pitch": "Campus event hub for Karnavati University. Passes live on the phone and still scan at the gate with no signal.",
+    "stack": ["Next.js", "Firebase", "IndexedDB", "TypeScript"],
+    "tag": "Live",
+    "url": "https://kuevents.in"
+  },
+  {
+    "slug": "eliteqr",
+    "title": "EliteQR",
+    "pitch": "Dynamic QR codes with scan analytics, plus a menu and ordering product for restaurants and cafes.",
+    "stack": ["Node.js", "Firebase", "Razorpay", "Vercel"],
+    "tag": "Live",
+    "url": "https://eliteqr.in"
+  },
+  {
+    "slug": "jarvis",
+    "title": "JARVIS",
+    "pitch": "Local-first voice assistant for Windows. English and Hindi, offline LLM by default, Claude only for hard requests.",
+    "stack": ["Python", "Ollama", "Whisper", "MCP"],
+    "tag": "Private build"
+  },
+  {
+    "slug": "portfolio",
+    "title": "agamsharma.com",
+    "pitch": "My portfolio as a cinematic space scene. Scroll to fly the camera through planets, nebulae and projects.",
+    "stack": ["R3F", "Three.js", "Blender", "Vite"],
+    "tag": "Live",
+    "url": "https://agamsharma.com"
+  },
+  {
+    "slug": "agam-computing",
+    "title": "Agam Computing",
+    "pitch": "An ecosystem of my own: Agam OS (AOS), AgamLang and Agam Developer OS.",
+    "stack": [],
+    "tag": "In progress",
+    "repo": "https://github.com/Agamsma/Agam-Computing"
+  },
+  {
+    "slug": "machineear",
+    "title": "MachineEar",
+    "pitch": "TODO: one-line pitch from Agam",
+    "stack": [],
+    "tag": "In progress",
+    "repo": "https://github.com/Agamsma/MachineEar"
+  },
+  {
+    "slug": "pocket-factory",
+    "title": "Pocket-Factory",
+    "pitch": "TODO: one-line pitch from Agam",
+    "stack": [],
+    "tag": "In progress",
+    "repo": "https://github.com/Agamsma/Pocket-Factory"
+  },
+  {
+    "slug": "recon-x",
+    "title": "RECON-X / OmniSight",
+    "pitch": "TODO: one-line pitch from Agam",
+    "stack": [],
+    "tag": "In progress"
+  }
+]
