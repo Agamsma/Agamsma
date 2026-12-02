@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220" role="img" aria-labelledby="title">
+<title id="title">KU Events: Campus event hub for Karnavati University. Passes live on the phone and still scan at the gate with no signal.</title>
+<defs>
+<linearGradient id="border" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="0.35" stop-color="#243056"/><stop offset="0.65" stop-color="#243056"/><stop offset="1" stop-color="#A78BFA"/><animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="8s" repeatCount="indefinite"/></linearGradient>
+<radialGradient id="corner" cx="100%" cy="0%" r="70%"><stop offset="0" stop-color="#22D3EE" stop-opacity="0.202"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="438" height="218" rx="16" fill="#111833"/>
+<rect x="1" y="1" width="438" height="218" rx="16" fill="url(#corner)"/>
+<rect x="1" y="1" width="438" height="218" rx="16" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+<text x="24" y="54" font-family="'Space Grotesk','Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="700" fill="#E6EDF7">KU Events</text>
+<g transform="translate(353 32)"><rect width="63" height="24" rx="12" fill="none" stroke="#22D3EE"/><circle cx="13" cy="12" r="3.5" fill="#22D3EE"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle><text x="24" y="16.5" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono',monospace" font-size="12" fill="#22D3EE">Live</text></g>
+<g font-family="'Space Grotesk','Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15" fill="#8B9BB8"><text x="24" y="92">Campus event hub for Karnavati University.</text><text x="24" y="114">Passes live on the phone and still scan at the</text><text x="24" y="136">gate with no signal.</text></g>
+<g font-family="'JetBrains Mono',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono',monospace" font-size="12" fill="#E6EDF7"><g transform="translate(24 156)"><rect width="68" height="24" rx="12" fill="none" stroke="#243056"/><text x="34" y="16.5" text-anchor="middle">Next.js</text></g><g transform="translate(100 156)"><rect width="76" height="24" rx="12" fill="none" stroke="#243056"/><text x="38" y="16.5" text-anchor="middle">Firebase</text></g><g transform="translate(184 156)"><rect width="83" height="24" rx="12" fill="none" stroke="#243056"/><text x="41.5" y="16.5" text-anchor="middle">IndexedDB</text></g><g transform="translate(275 156)"><rect width="90" height="24" rx="12" fill="none" stroke="#243056"/><text x="45" y="16.5" text-anchor="middle">TypeScript</text></g></g>
+<text x="24" y="204" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#22D3EE">↗ kuevents.in</text>
+</svg>

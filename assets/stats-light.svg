@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="130" viewBox="0 0 880 130" role="img" aria-labelledby="title">
+<title id="title">Contributions, last year: 756, Current streak: 4 days, Longest streak: 13 days, Active days: 68</title>
+<rect x="0.5" y="0.5" width="879" height="129" rx="16" fill="#FFFFFF" stroke="#D5DEEE"/>
+<g transform="translate(128 0)">
+<text y="66" text-anchor="middle" font-family="'Space Grotesk','Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#0891B2">756</text>
+<text y="96" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono',monospace" font-size="13" fill="#51607A">Contributions, last year</text></g><g transform="translate(336 0)">
+<text y="66" text-anchor="middle" font-family="'Space Grotesk','Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#7C3AED">4 days</text>
+<text y="96" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono',monospace" font-size="13" fill="#51607A">Current streak</text></g><g transform="translate(544 0)">
+<text y="66" text-anchor="middle" font-family="'Space Grotesk','Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#0891B2">13 days</text>
+<text y="96" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono',monospace" font-size="13" fill="#51607A">Longest streak</text></g><g transform="translate(752 0)">
+<text y="66" text-anchor="middle" font-family="'Space Grotesk','Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="34" font-weight="700" fill="#7C3AED">68</text>
+<text y="96" text-anchor="middle" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono',monospace" font-size="13" fill="#51607A">Active days</text></g>
+<text x="860" y="118" text-anchor="end" font-family="'JetBrains Mono',Consolas,'SFMono-Regular',Menlo,'DejaVu Sans Mono',monospace" font-size="10" fill="#51607A">updated 2 Dec 2026</text>
+</svg>
