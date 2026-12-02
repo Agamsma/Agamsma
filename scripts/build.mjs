@@ -145,34 +145,44 @@ ${rows}
 
 const TAG_COLOR = { 'Live': 'cyan', 'In progress': 'violet' };
 
-function card(t, p) {
+// One SVG per card that restyles itself with prefers-color-scheme, because GitHub breaks <picture> inside <a>
+// and no longer honors #gh-*-mode-only. Limit: follows the OS theme, not a GitHub theme forced to differ from it.
+function cardStyle(t, accent, linked) {
+  return `.s{fill:${t.surface}}.tx{fill:${t.text}}.mu{fill:${t.muted}}.ac{fill:${accent(t)}}.acs{stroke:${accent(t)}}.bd{stroke:${t.border}}`
+    + `.lk{fill:${linked ? t.cyan : t.muted}}.g1{stop-color:${t.cyan}}.g2{stop-color:${t.border}}.g3{stop-color:${t.violet}}`
+    + `.k0{stop-color:${accent(t)};stop-opacity:${0.18 * t.glow + 0.04}}.k1{stop-color:${accent(t)};stop-opacity:0}`;
+}
+
+function card(p) {
   const W = 440, H = 220, pad = 24;
-  const accent = t[TAG_COLOR[p.tag] || 'muted'];
+  const accent = (t) => t[TAG_COLOR[p.tag] || 'muted'];
+  const linked = Boolean(p.url || p.repo);
   const tagW = Math.round(p.tag.length * 12 * MONO_W + (p.tag === 'Live' ? 34 : 22));
-  const tagDot = p.tag === 'Live' ? `<circle cx="13" cy="12" r="3.5" fill="${accent}"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>` : '';
+  const tagDot = p.tag === 'Live' ? `<circle cx="13" cy="12" r="3.5" class="ac"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></circle>` : '';
   const pitch = wrap(p.pitch, 48).slice(0, 3).map((l, i) => `<text x="${pad}" y="${92 + i * 22}">${esc(l)}</text>`).join('');
   let cx = pad, chips = '';
   for (const s of p.stack) {
     const w = Math.round(s.length * 12 * MONO_W + 18);
     if (cx + w > W - pad) break;
-    chips += `<g transform="translate(${cx} 156)"><rect width="${w}" height="24" rx="12" fill="none" stroke="${t.border}"/><text x="${w / 2}" y="16.5" text-anchor="middle">${esc(s)}</text></g>`;
+    chips += `<g transform="translate(${cx} 156)"><rect width="${w}" height="24" rx="12" fill="none" class="bd"/><text x="${w / 2}" y="16.5" text-anchor="middle">${esc(s)}</text></g>`;
     cx += w + 8;
   }
   const link = p.url ? '↗ ' + p.url.replace(/^https?:\/\//, '') : p.repo ? '↗ ' + p.repo.replace(/^https:\/\//, '') : 'Private repo, no public link yet';
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title">
 <title id="title">${esc(p.title)}: ${esc(p.pitch)}</title>
+<style>${cardStyle(themes.dark, accent, linked)}@media (prefers-color-scheme: light){${cardStyle(themes.light, accent, linked)}}</style>
 <defs>
-<linearGradient id="border" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${t.cyan}"/><stop offset="0.35" stop-color="${t.border}"/><stop offset="0.65" stop-color="${t.border}"/><stop offset="1" stop-color="${t.violet}"/><animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="8s" repeatCount="indefinite"/></linearGradient>
-<radialGradient id="corner" cx="100%" cy="0%" r="70%"><stop offset="0" stop-color="${accent}" stop-opacity="${0.18 * t.glow + 0.04}"/><stop offset="1" stop-color="${accent}" stop-opacity="0"/></radialGradient>
+<linearGradient id="border" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="g1"/><stop offset="0.35" class="g2"/><stop offset="0.65" class="g2"/><stop offset="1" class="g3"/><animateTransform attributeName="gradientTransform" type="rotate" from="0 0.5 0.5" to="360 0.5 0.5" dur="8s" repeatCount="indefinite"/></linearGradient>
+<radialGradient id="corner" cx="100%" cy="0%" r="70%"><stop offset="0" class="k0"/><stop offset="1" class="k1"/></radialGradient>
 </defs>
-<rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="16" fill="${t.surface}"/>
+<rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="16" class="s"/>
 <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="16" fill="url(#corner)"/>
 <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="16" fill="none" stroke="url(#border)" stroke-width="1.5"/>
-<text x="${pad}" y="54" font-family="${fonts.sans}" font-size="24" font-weight="700" fill="${t.text}">${esc(p.title)}</text>
-<g transform="translate(${W - pad - tagW} 32)"><rect width="${tagW}" height="24" rx="12" fill="none" stroke="${accent}"/>${tagDot}<text x="${p.tag === 'Live' ? 24 : 11}" y="16.5" font-family="${fonts.mono}" font-size="12" fill="${accent}">${esc(p.tag)}</text></g>
-<g font-family="${fonts.sans}" font-size="15" fill="${t.muted}">${pitch}</g>
-<g font-family="${fonts.mono}" font-size="12" fill="${t.text}">${chips}</g>
-<text x="${pad}" y="204" font-family="${fonts.mono}" font-size="12.5" fill="${p.url || p.repo ? t.cyan : t.muted}">${esc(link)}</text>
+<text x="${pad}" y="54" font-family="${fonts.sans}" font-size="24" font-weight="700" class="tx">${esc(p.title)}</text>
+<g transform="translate(${W - pad - tagW} 32)"><rect width="${tagW}" height="24" rx="12" fill="none" class="acs"/>${tagDot}<text x="${p.tag === 'Live' ? 24 : 11}" y="16.5" font-family="${fonts.mono}" font-size="12" class="ac">${esc(p.tag)}</text></g>
+<g font-family="${fonts.sans}" font-size="15" class="mu">${pitch}</g>
+<g font-family="${fonts.mono}" font-size="12" class="tx">${chips}</g>
+<text x="${pad}" y="204" font-family="${fonts.mono}" font-size="12.5" class="lk">${esc(link)}</text>
 </svg>`;
 }
 
@@ -196,8 +206,8 @@ export function buildAll(root = '.') {
     out(`header-${mode}.svg`, header(t, hero));
     out(`divider-${mode}.svg`, divider(t));
     out(`skills-${mode}.svg`, skills(t, groups));
-    for (const p of projects) out(`cards/${p.slug}-${mode}.svg`, card(t, p));
   }
+  for (const p of projects) out(`cards/${p.slug}.svg`, card(p));
   const readme = `${root}/README.md`;
   let md = readFileSync(readme, 'utf8');
   md = replaceSection(md, 'PROJECTS', cardGrid(projects.filter((p) => p.tag !== 'In progress')));
@@ -212,15 +222,10 @@ export function replaceSection(md, name, body) {
   return md.replace(re, (_, a, b) => `${a}\n${body}\n${b}`);
 }
 
-export const picture = (base, alt, width) => `<picture><source media="(prefers-color-scheme: dark)" srcset="${base}-dark.svg"><source media="(prefers-color-scheme: light)" srcset="${base}-light.svg"><img src="${base}-dark.svg" alt="${esc(alt)}" width="${width}"></picture>`;
-
-// GitHub moves <img> out of a <picture> nested in <a>, so linked cards use the #gh-*-mode-only fragments instead.
 function cardGrid(projects) {
   return projects.map((p) => {
-    const href = p.url || p.repo, alt = esc(`${p.title}: ${p.pitch}`);
-    if (!href) return picture(`assets/cards/${p.slug}`, `${p.title}: ${p.pitch}`, '49%');
-    return ['dark', 'light'].map((m) => `<a href="${href}"><img src="assets/cards/${p.slug}-${m}.svg#gh-${m}-mode-only" alt="${alt}" width="49%"></a>`).join('');
+    const href = p.url || p.repo;
+    const img = `<img src="assets/cards/${p.slug}.svg" alt="${esc(`${p.title}: ${p.pitch}`)}" width="49%">`;
+    return href ? `<a href="${href}">${img}</a>` : img;
   }).join('\n');
 }
-
-if (process.argv[1] === fileURLToPath(import.meta.url)) console.log(buildAll().join('\n'));

@@ -18,20 +18,20 @@ B.Tech CSE (AI/ML) at Karnavati University, Data Science at IIT Madras, Vice Cha
 ## What I build
 
 <!-- PROJECTS:START -->
-<a href="https://imperial-x-six.vercel.app"><img src="assets/cards/imperial-x-dark.svg#gh-dark-mode-only" alt="Imperial-X: Storm nowcasting dashboard for SIH 2026: which hazard, where, how sure, and how many minutes officials have." width="49%"></a><a href="https://imperial-x-six.vercel.app"><img src="assets/cards/imperial-x-light.svg#gh-light-mode-only" alt="Imperial-X: Storm nowcasting dashboard for SIH 2026: which hazard, where, how sure, and how many minutes officials have." width="49%"></a>
-<a href="https://kuevents.in"><img src="assets/cards/kuevents-dark.svg#gh-dark-mode-only" alt="KU Events: Campus event hub for Karnavati University. Passes live on the phone and still scan at the gate with no signal." width="49%"></a><a href="https://kuevents.in"><img src="assets/cards/kuevents-light.svg#gh-light-mode-only" alt="KU Events: Campus event hub for Karnavati University. Passes live on the phone and still scan at the gate with no signal." width="49%"></a>
-<a href="https://eliteqr.in"><img src="assets/cards/eliteqr-dark.svg#gh-dark-mode-only" alt="EliteQR: Dynamic QR codes with scan analytics, plus a menu and ordering product for restaurants and cafes." width="49%"></a><a href="https://eliteqr.in"><img src="assets/cards/eliteqr-light.svg#gh-light-mode-only" alt="EliteQR: Dynamic QR codes with scan analytics, plus a menu and ordering product for restaurants and cafes." width="49%"></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jarvis-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/jarvis-light.svg"><img src="assets/cards/jarvis-dark.svg" alt="JARVIS: Local-first voice assistant for Windows. English and Hindi, offline LLM by default, Claude only for hard requests." width="49%"></picture>
-<a href="https://agamsharma.com"><img src="assets/cards/portfolio-dark.svg#gh-dark-mode-only" alt="agamsharma.com: My portfolio as a cinematic space scene. Scroll to fly the camera through planets, nebulae and projects." width="49%"></a><a href="https://agamsharma.com"><img src="assets/cards/portfolio-light.svg#gh-light-mode-only" alt="agamsharma.com: My portfolio as a cinematic space scene. Scroll to fly the camera through planets, nebulae and projects." width="49%"></a>
+<a href="https://imperial-x-six.vercel.app"><img src="assets/cards/imperial-x.svg" alt="Imperial-X: Storm nowcasting dashboard for SIH 2026: which hazard, where, how sure, and how many minutes officials have." width="49%"></a>
+<a href="https://kuevents.in"><img src="assets/cards/kuevents.svg" alt="KU Events: Campus event hub for Karnavati University. Passes live on the phone and still scan at the gate with no signal." width="49%"></a>
+<a href="https://eliteqr.in"><img src="assets/cards/eliteqr.svg" alt="EliteQR: Dynamic QR codes with scan analytics, plus a menu and ordering product for restaurants and cafes." width="49%"></a>
+<img src="assets/cards/jarvis.svg" alt="JARVIS: Local-first voice assistant for Windows. English and Hindi, offline LLM by default, Claude only for hard requests." width="49%">
+<a href="https://agamsharma.com"><img src="assets/cards/portfolio.svg" alt="agamsharma.com: My portfolio as a cinematic space scene. Scroll to fly the camera through planets, nebulae and projects." width="49%"></a>
 <!-- PROJECTS:END -->
 
 ### In the lab
 
 <!-- IN-PROGRESS:START -->
-<a href="https://github.com/Agamsma/Agam-Computing"><img src="assets/cards/agam-computing-dark.svg#gh-dark-mode-only" alt="Agam Computing: An ecosystem of my own: Agam OS (AOS), AgamLang and Agam Developer OS." width="49%"></a><a href="https://github.com/Agamsma/Agam-Computing"><img src="assets/cards/agam-computing-light.svg#gh-light-mode-only" alt="Agam Computing: An ecosystem of my own: Agam OS (AOS), AgamLang and Agam Developer OS." width="49%"></a>
-<a href="https://github.com/Agamsma/MachineEar"><img src="assets/cards/machineear-dark.svg#gh-dark-mode-only" alt="MachineEar: TODO: one-line pitch from Agam" width="49%"></a><a href="https://github.com/Agamsma/MachineEar"><img src="assets/cards/machineear-light.svg#gh-light-mode-only" alt="MachineEar: TODO: one-line pitch from Agam" width="49%"></a>
-<a href="https://github.com/Agamsma/Pocket-Factory"><img src="assets/cards/pocket-factory-dark.svg#gh-dark-mode-only" alt="Pocket-Factory: TODO: one-line pitch from Agam" width="49%"></a><a href="https://github.com/Agamsma/Pocket-Factory"><img src="assets/cards/pocket-factory-light.svg#gh-light-mode-only" alt="Pocket-Factory: TODO: one-line pitch from Agam" width="49%"></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/recon-x-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/recon-x-light.svg"><img src="assets/cards/recon-x-dark.svg" alt="RECON-X / OmniSight: TODO: one-line pitch from Agam" width="49%"></picture>
+<a href="https://github.com/Agamsma/Agam-Computing"><img src="assets/cards/agam-computing.svg" alt="Agam Computing: An ecosystem of my own: Agam OS (AOS), AgamLang and Agam Developer OS." width="49%"></a>
+<a href="https://github.com/Agamsma/MachineEar"><img src="assets/cards/machineear.svg" alt="MachineEar: TODO: one-line pitch from Agam" width="49%"></a>
+<a href="https://github.com/Agamsma/Pocket-Factory"><img src="assets/cards/pocket-factory.svg" alt="Pocket-Factory: TODO: one-line pitch from Agam" width="49%"></a>
+<img src="assets/cards/recon-x.svg" alt="RECON-X / OmniSight: TODO: one-line pitch from Agam" width="49%">
 <!-- IN-PROGRESS:END -->
 
 ## Tech I use
