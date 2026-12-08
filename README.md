@@ -51,11 +51,11 @@ B.Tech CSE (AI/ML) at Karnavati University, Data Science at IIT Madras, Vice Cha
 **Recently updated repos**
 
 <!-- LATEST-REPOS:START -->
+- **[Pocket-Factory](https://github.com/Agamsma/Pocket-Factory)** <sub>TypeScript · updated 8 Dec 2026</sub>
 - **[imperial-x](https://github.com/Agamsma/imperial-x)**: Imperial-X: storm nowcasting dashboard idea for SIH 2026 (SIH26084). Team OmniSense. Demo uses synthetic data. <sub>TypeScript · updated 2 Dec 2026</sub>
 - **[venderbridge](https://github.com/Agamsma/venderbridge)**: Procurement and vendor management: RFQs, quotation comparison, approvals, auto-generated POs and GST invoices. Node.js, Express, MySQL. <sub>JavaScript · updated 2 Dec 2026</sub>
 - **[ai-music-composer](https://github.com/Agamsma/ai-music-composer)** <sub>JavaScript · updated 23 Apr 2025</sub>
 - **[Resume-project-](https://github.com/Agamsma/Resume-project-)** <sub>HTML · updated 21 Feb 2025</sub>
-- **[html-port](https://github.com/Agamsma/html-port)** <sub>HTML · updated 21 Feb 2025</sub>
 <!-- LATEST-REPOS:END -->
 
 **Recent public activity**
