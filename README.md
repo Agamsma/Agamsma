@@ -61,11 +61,11 @@ B.Tech CSE (AI/ML) at Karnavati University, Data Science at IIT Madras, Vice Cha
 **Recent public activity**
 
 <!-- ACTIVITY:START -->
+- Pushed to [Pocket-Factory](https://github.com/Agamsma/Pocket-Factory) <sub>8 Dec 2026</sub>
 - Pushed to [venderbridge](https://github.com/Agamsma/venderbridge) <sub>2 Dec 2026</sub>
 - Merged PR #3 in [imperial-x](https://github.com/Agamsma/imperial-x) <sub>2 Dec 2026</sub>
 - Merged PR #1 in [venderbridge](https://github.com/Agamsma/venderbridge) <sub>2 Dec 2026</sub>
 - Opened PR #1 in [venderbridge](https://github.com/Agamsma/venderbridge) <sub>2 Dec 2026</sub>
-- Opened PR #3 in [imperial-x](https://github.com/Agamsma/imperial-x) <sub>2 Dec 2026</sub>
 <!-- ACTIVITY:END -->
 
 <!-- WAKATIME:START -->
